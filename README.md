@@ -24,10 +24,10 @@ Software engineer with around six years of experience building modern web applic
 
 At **HaiSoTec** I'm responsible for product development, architecture, engineering and operations and lead a team of around five. Four SaaS products for the German mid-market are in live customer use:
 
-- 🎫 **Helpdesk** – bidirectional SAP Business One integration via the Service Layer, plus an AI assistant for ticket handling on Vertex AI (Gemini); personal data is masked before it reaches the model
-- 🧾 **Order management with e-invoicing** – from enquiry to invoice, ZUGFeRD/Factur-X to EN 16931, digital delivery-note signature
-- ⏱️ **Time tracking** – live timer, overtime account and leave management, automatic enforcement of the German Working Hours Act
-- 🗂️ **Digital personnel file** – deadline monitoring, permission model down to field level, GDPR functions with audit logs
+🎫 **Helpdesk** – bidirectional SAP Business One integration via the Service Layer, plus an AI assistant for ticket handling on Vertex AI (Gemini); personal data is masked before it reaches the model<br>
+🧾 **Order management with e-invoicing** – from enquiry to invoice, ZUGFeRD/Factur-X to EN 16931, digital delivery-note signature<br>
+⏱️ **Time tracking** – live timer, overtime account and leave management, automatic enforcement of the German Working Hours Act<br>
+🗂️ **Digital personnel file** – deadline monitoring, permission model down to field level, GDPR functions with audit logs
 
 Alongside this: client projects in custom development, systems integration and process automation.
 
@@ -35,11 +35,11 @@ Alongside this: client projects in custom development, systems integration and p
 
 ## 🛠️ How I build
 
-- 🔹 **Full-stack** – Vue.js/Nuxt and TypeScript in the frontend; Node.js, Firestore and BigQuery in the backend
-- 🔹 **Integration** – SAP Business One, Microsoft Graph, Google Workspace, Jira and Asana APIs; ETL pipelines into BigQuery
-- 🔹 **Operation** – tenant-separated data storage, GDPR-compliant on Google Cloud in Frankfurt, audit logging
-- 🔹 **Quality** – reusable components, automated tests with Vitest and Playwright, technical documentation
-- 🔹 **AI** – Vertex AI/Gemini and local Whisper inside existing business processes; Claude & Claude Code
+🔹 **Full-stack** – Vue.js/Nuxt and TypeScript in the frontend; Node.js, Firestore and BigQuery in the backend<br>
+🔹 **Integration** – SAP Business One, Microsoft Graph, Google Workspace, Jira and Asana APIs; ETL pipelines into BigQuery<br>
+🔹 **Operation** – tenant-separated data storage, GDPR-compliant on Google Cloud in Frankfurt, audit logging<br>
+🔹 **Quality** – reusable components, automated tests with Vitest and Playwright, technical documentation<br>
+🔹 **AI** – Vertex AI/Gemini and local Whisper inside existing business processes; Claude & Claude Code
 
 ---
 
