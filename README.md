@@ -22,12 +22,14 @@ Software engineer with around six years of experience building modern web applic
 
 ## 🚀 What I'm working on
 
-At **HaiSoTec** I'm responsible for product development, architecture, engineering and operations and lead a team of around five. Four SaaS products for the German mid-market are in live customer use:
+At **HaiSoTec** I'm responsible for product development, architecture, engineering and operations and lead a team of around five. Four SaaS products for the German mid-market are in live customer use – each with its own page on [haisotec.de](https://haisotec.de/en/produkte):
 
-🎫 **Helpdesk** – bidirectional SAP Business One integration via the Service Layer, plus an AI assistant for ticket handling on Vertex AI (Gemini); personal data is masked before it reaches the model<br>
-🧾 **Order management with e-invoicing** – from enquiry to invoice, ZUGFeRD/Factur-X to EN 16931, digital delivery-note signature<br>
-⏱️ **Time tracking** – live timer, overtime account and leave management, automatic enforcement of the German Working Hours Act<br>
-🗂️ **Digital personnel file** – deadline monitoring, permission model down to field level, GDPR functions with audit logs
+🎫 **[Tickets](https://haisotec.de/en/ticketsystem)** – helpdesk with bidirectional SAP Business One integration via the Service Layer, plus an AI assistant for ticket handling on Vertex AI (Gemini); personal data is masked before it reaches the model<br>
+🧾 **[Vorgano](https://haisotec.de/en/vorgano)** – order management with e-invoicing: from enquiry to invoice, ZUGFeRD/Factur-X to EN 16931, digital delivery-note signature<br>
+⏱️ **[Times](https://haisotec.de/en/haisotec-times)** – time tracking with live timer, overtime account and leave management, automatic enforcement of the German Working Hours Act<br>
+🗂️ **[People](https://haisotec.de/en/haisotec-people)** – digital personnel file with deadline monitoring, permission model down to field level, GDPR functions with audit logs
+
+🌐 I built the company website [haisotec.de](https://haisotec.de) with Nuxt.
 
 Alongside this: client projects in custom development, systems integration and process automation.
 
