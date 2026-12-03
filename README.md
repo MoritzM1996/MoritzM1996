@@ -1,16 +1,99 @@
-# Moritz Müller
+# 👋 Hi, I'm Moritz
 
-Software engineer and managing director of [HaiSoTec GmbH](https://haisotec.de) in Haigerloch, Germany.
-Around six years of building web applications and cloud backends – from concept and architecture
-to deployment and operation.
+<div align="center">
 
-**Stack:** Vue.js · Nuxt · TypeScript · Node.js · Firestore · BigQuery · Google Cloud ·
-API & ERP integration (SAP Business One)
+### 💡 Software engineer & managing director of [HaiSoTec GmbH](https://github.com/HaiSoTec)
 
-**Currently:** developing and running four SaaS products for the German mid-market – a helpdesk
-with SAP Business One integration, order management with e-invoicing, time tracking and a digital
-personnel file – including an AI assistant for ticket handling on Vertex AI (Gemini). Alongside
-this, client projects in custom development, systems integration and process automation.
+Web applications, cloud backends and ERP integration – from concept to operation
 
-My work for HaiSoTec and its clients lives in private repositories – the contribution graph
-shows the activity, not the code.
+[![Website](https://img.shields.io/badge/🌐_Website-haisotec.de-blue?style=for-the-badge)](https://haisotec.de)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/moritz-m%C3%BCller-50303b381)
+[![HaiSoTec on GitHub](https://img.shields.io/badge/GitHub-HaiSoTec-181717?style=for-the-badge&logo=github)](https://github.com/HaiSoTec)
+
+</div>
+
+---
+
+## 🎯 About me
+
+Software engineer with around six years of experience building modern web applications and cloud-based backend systems. Focus on component-based frontends with **Vue.js and Nuxt** and on connecting existing enterprise systems through **REST APIs** – hands-on from concept through architecture and implementation to deployment and operation.
+
+---
+
+## 🚀 What I'm working on
+
+At **HaiSoTec** I'm responsible for product development, architecture, engineering and operations and lead a team of around five. Four SaaS products for the German mid-market are in live customer use:
+
+- 🎫 **Helpdesk** – bidirectional SAP Business One integration via the Service Layer, plus an AI assistant for ticket handling on Vertex AI (Gemini); personal data is masked before it reaches the model
+- 🧾 **Order management with e-invoicing** – from enquiry to invoice, ZUGFeRD/Factur-X to EN 16931, digital delivery-note signature
+- ⏱️ **Time tracking** – live timer, overtime account and leave management, automatic enforcement of the German Working Hours Act
+- 🗂️ **Digital personnel file** – deadline monitoring, permission model down to field level, GDPR functions with audit logs
+
+Alongside this: client projects in custom development, systems integration and process automation.
+
+---
+
+## 🛠️ How I build
+
+- 🔹 **Full-stack** – Vue.js/Nuxt and TypeScript in the frontend; Node.js, Firestore and BigQuery in the backend
+- 🔹 **Integration** – SAP Business One, Microsoft Graph, Google Workspace, Jira and Asana APIs; ETL pipelines into BigQuery
+- 🔹 **Operation** – tenant-separated data storage, GDPR-compliant on Google Cloud in Frankfurt, audit logging
+- 🔹 **Quality** – reusable components, automated tests with Vitest and Playwright, technical documentation
+- 🔹 **AI** – Vertex AI/Gemini and local Whisper inside existing business processes; Claude & Claude Code
+
+---
+
+## 🔧 Tech stack
+
+<div align="center">
+
+### Frontend
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=black)
+![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+
+### Backend & APIs
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Cloud Functions](https://img.shields.io/badge/Cloud_Functions-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+
+### Cloud & data
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+
+### Integration & AI
+![SAP Business One](https://img.shields.io/badge/SAP_Business_One-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Asana](https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_on_Vertex_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+### Quality & tools
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/🎭_Playwright-2EAD33?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+
+</div>
+
+---
+
+## 📈 Career
+
+- **since 11/2025** – Software engineer & managing director · HaiSoTec GmbH, Haigerloch
+- **03/2025 – 10/2025** – Head of application development · DATEC24, Stuttgart
+- **09/2020 – 02/2025** – Google Cloud engineer, before that internship semester and working student · Public Cloud Group, Magstadt
+- **10/2022** – B.Sc. Computer Science, software engineering specialisation · Furtwangen University
+
+---
+
+<div align="center">
+
+🔒 *My work for HaiSoTec and its clients lives in private repositories – the contribution graph shows the activity, not the code.*
+
+</div>
