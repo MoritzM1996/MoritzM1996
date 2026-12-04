@@ -22,7 +22,7 @@ Software engineer with around six years of experience building modern web applic
 
 ## 🚀 What I'm working on
 
-At **HaiSoTec** I'm responsible for product development, architecture, engineering and operations and lead a team of around five. Four SaaS products for the German mid-market are in live customer use – each with its own page on [haisotec.de](https://haisotec.de/en/produkte):
+At **HaiSoTec** I'm responsible for product development, architecture, engineering and operations, and lead a team of around five. Four SaaS products for the German mid-market are in live customer use – each with its own page on [haisotec.de](https://haisotec.de/en/produkte):
 
 🎫 **[Tickets](https://haisotec.de/en/ticketsystem)** – helpdesk with bidirectional SAP Business One integration via the Service Layer, plus an AI assistant for ticket handling on Vertex AI (Gemini); personal data is masked before it reaches the model<br>
 🧾 **[Vorgano](https://haisotec.de/en/vorgano)** – order management with e-invoicing: from enquiry to invoice, ZUGFeRD/Factur-X to EN 16931, digital delivery-note signature<br>
@@ -37,10 +37,10 @@ Alongside this: client projects in custom development, systems integration and p
 
 ## 🛠️ How I build
 
-🔹 **Full-stack** – Vue.js/Nuxt and TypeScript in the frontend; Node.js, Firestore and BigQuery in the backend<br>
+🔹 **Full-stack** – Vue.js/Nuxt and TypeScript on the frontend; Node.js/Express, Firestore and BigQuery on the backend<br>
 🔹 **Integration** – SAP Business One, Microsoft Graph, Google Workspace, Jira and Asana APIs; ETL pipelines into BigQuery<br>
-🔹 **Operation** – tenant-separated data storage, GDPR-compliant on Google Cloud in Frankfurt, audit logging<br>
-🔹 **Quality** – reusable components, automated tests with Vitest and Playwright, technical documentation<br>
+🔹 **Operation** – tenant-separated data storage, GDPR-compliant hosting on Google Cloud in Frankfurt, audit logging<br>
+🔹 **Quality** – reusable components, automated tests with Vitest and Playwright, CI/CD with GitHub Actions, technical documentation<br>
 🔹 **AI** – Vertex AI/Gemini and local Whisper inside existing business processes; Claude & Claude Code
 
 ---
@@ -49,16 +49,24 @@ Alongside this: client projects in custom development, systems integration and p
 
 <div align="center">
 
+### Languages
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA2bDcgNi03IDZNMTMgMThoNyIvPjwvc3ZnPg%3D%3D)](https://learn.microsoft.com/en-us/powershell/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
 ### Frontend
 [![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)](https://vuejs.org)
 [![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)](https://nuxt.com)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=black)](https://pinia.vuejs.org)
 [![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white)](https://vuetifyjs.com)
 [![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev)
 
 ### Backend & APIs
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com)
 [![Cloud Functions](https://img.shields.io/badge/Cloud_Functions-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://cloud.google.com/functions)
 [![Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)](https://developers.google.com/apps-script)
 
@@ -67,17 +75,20 @@ Alongside this: client projects in custom development, systems integration and p
 [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
 [![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)](https://cloud.google.com/bigquery)
 [![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)](https://mariadb.org)
+[![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)](https://cloud.google.com/looker-studio)
 
 ### Integration & AI
 [![SAP Business One](https://img.shields.io/badge/SAP_Business_One-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://www.sap.com/products/erp/business-one.html)
 [![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)](https://www.atlassian.com/software/jira)
 [![Asana](https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white)](https://asana.com)
-[![Gemini](https://img.shields.io/badge/Gemini_on_Vertex_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://cloud.google.com/vertex-ai)
-[![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/product/claude-code)
+[![Gemini on Vertex AI](https://img.shields.io/badge/Gemini_on_Vertex_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://cloud.google.com/vertex-ai)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/product/claude-code)
+[![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io)
 
 ### Quality & tools
 [![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev)
 [![Playwright](https://img.shields.io/badge/🎭_Playwright-2EAD33?style=for-the-badge)](https://playwright.dev)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
 [![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)](https://www.atlassian.com/software/confluence)
 
@@ -89,7 +100,7 @@ Alongside this: client projects in custom development, systems integration and p
 
 - **since 11/2025** – Software engineer & managing director · HaiSoTec GmbH, Haigerloch
 - **03/2025 – 10/2025** – Head of application development · DATEC24, Stuttgart
-- **09/2020 – 02/2025** – Google Cloud engineer, before that internship semester and working student · Public Cloud Group, Magstadt
+- **09/2020 – 02/2025** – Google Cloud engineer; before that, internship semester and working student · Public Cloud Group, Magstadt
 - **10/2022** – B.Sc. Computer Science, software engineering specialisation · Furtwangen University
 
 ---
